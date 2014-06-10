@@ -1,24 +1,24 @@
 RLOGS Braindump
 
 ### User Experience:
-Lobby
+_**Lobby**_
 * User navigates to website. Loads Lobby
 * User logs into RLOGS server via web browser
 * User settings are loaded (preferences, account info, stats?)
 * User can view list of all current games being played on the server (show stats from in-game)
-Play
+**_Play_**
 * User selects a game to play
 * User can edit config/rc file for selected game (config/rc file exists on RLOGS server and accessible via web)
 * User loads game and plays graphical version in browser via keyboard (must have) and mouse (meh, I guess)
 * User can play game as Tiles or Ascii.
 * User can save game and return to RLOGS main lobby
-Watching
+_**Watching**_
 * User can select a game to watch
 * User watches game playing in browser
 * User can watch game as Tiles or Ascii.
 * User can chat with the player or other watchers in the game
 * User can exit game watching
-Archive Games
+_**Archive Games**_
 * User can go to Archives section of lobby
 * User can search for a game in the archives (similar to !lg or !lm sequell commands)
 * User can load up the archived game and watch it play
