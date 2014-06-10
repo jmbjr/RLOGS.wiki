@@ -1,5 +1,7 @@
 RLOGS Braindump
 
+* [[Protocol]]
+
 ### User Experience:
 _**Lobby**_
 * User navigates to website. Loads Lobby
