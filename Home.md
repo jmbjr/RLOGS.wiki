@@ -1,6 +1,6 @@
 RLOGS Braindump
 
-# User Experience:
+### User Experience:
 Lobby
 * User navigates to website. Loads Lobby
 * User logs into RLOGS server via web browser
@@ -28,7 +28,7 @@ Archive Games
 * User can exit archive game watching
 * User can watch another person who has loaded up an archive game and chat in that game
 
-# SSH
+### SSH
 * User logs into RLOGS server via ssh
 Same requirements as above, except there's only an Ascii
 This may not be a firm requirement if we can display Tiles AND Ascii above for the web version
