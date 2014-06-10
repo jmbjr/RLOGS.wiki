@@ -48,8 +48,10 @@ Dev exports breadcrumbs/replay/ttyrec file/data to aid in game watching and arch
 Dev exports "morgue" file, summarizing the entire game history to date. New file per game. (per user)
 Dev compiles version of game in whatever language they want and puts it on the server
 
-### Backend
+### Backend/Misx
 
 _**???**_
-?
+
+Might be nice to build in a server bot that can compile all of the exported data
+Might be nice to have a server bot announce pertinent milestones/logs/scores in IRC
 
