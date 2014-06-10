@@ -36,3 +36,18 @@ _**SSH**_
 Same requirements as above, except there's only an Ascii
 This may not be a firm requirement if we can display Tiles AND Ascii above for the web version
 
+### Game Developer
+_**Dev Stuff**_
+Dev creates game that has Ascii and Tiles display modes
+Dev creates Draw functions that can send graphics to RLOGS (canvases?)
+Dev exports milestone file in specified format with in-game highlights (per game version)
+Dev exports logfile file in specified format with post-game stats summary (per game version)
+Dev exports score file in specified format with post-game score summary (per game version)
+Dev exports breadcrumbs/replay/ttyrec file/data to aid in game watching and archives (per user or game version?)
+Dev exports "morgue" file, summarizing the entire game history to date. New file per game. (per user)
+Dev compiles version of game in whatever language they want and puts it on the server
+
+### Backend
+_**???**_
+?
+
