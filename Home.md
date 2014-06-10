@@ -37,6 +37,7 @@ Same requirements as above, except there's only an Ascii
 This may not be a firm requirement if we can display Tiles AND Ascii above for the web version
 
 ### Game Developer
+
 _**Dev Stuff**_
 Dev creates game that has Ascii and Tiles display modes
 Dev creates Draw functions that can send graphics to RLOGS (canvases?)
