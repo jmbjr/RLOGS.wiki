@@ -20,8 +20,22 @@ _**Watching**_
 * User can select a game to watch
 * User watches game playing in browser
 * User can watch game as Tiles or Ascii.
+* User can access any information that the player has access to (menus, inventory, maps, etc)
 * User can chat with the player or other watchers in the game
 * User can exit game watching
+
+_**Hybrid Play/Watch**_
+* Player can give a watcher temporary access to control the game (become Player-Watcher)
+* Player sets Player-Watcher's privilege level
+** 0 = Watch Only
+** 1 = Play-Watch (can't allow anyone else to Play-Watch)
+** 2 = Player (can set Play-Watch levels for other Watchers)
+* Player can take control back at any time
+
+_**SimulPlay Mode**_
+* Player can set SimulPlay mode, aka Twitch Plays Roguelike
+* SimulPlay mode means all watchers can submit commands to control the game
+* Player can turn off SimulPlay and revert back to Player-Only or give another watcher Play-Watch
 
 _**Archive Games**_
 * User can go to Archives section of lobby
@@ -30,6 +44,7 @@ _**Archive Games**_
 * User can either starting at specified milestone or from beginning
 * User can watch game as Tiles or Ascii.
 * User can fast-forward, slow-down, pause, etc the action.
+* User can enter game at specified location as a Player (creates a new game for that Player on server)
 * User can exit archive game watching
 * User can watch another person who has loaded up an archive game and chat in that game
 
