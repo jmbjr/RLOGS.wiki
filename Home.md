@@ -4,7 +4,7 @@ RLOGS Braindump
 
 ### User Experience:
 _**Lobby**_
-* User navigates to website. Loads Lobby
+* User navigates to website and sees Lobby
 * User logs into RLOGS server via web browser
 * User settings are loaded (preferences, account info, stats?)
 * User can view list of all current games being played on the server (show stats from in-game)
