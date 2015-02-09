@@ -1,6 +1,6 @@
 RLOGS Braindump
 
-* [[API]]
+* [[Relay API]]
 * [[Protocol]]
 
 ### User Experience:
